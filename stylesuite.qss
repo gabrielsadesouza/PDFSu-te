@@ -1,0 +1,129 @@
+/* fundo geral */
+QWidget {
+    background-color: #ffffff;
+    font-family: "Segoe UI", Arial;
+    font-size: 10pt;
+}
+
+/* título */
+QLabel#titleLabel {
+    font-size: 26pt;
+    font-weight: bold;
+    margin-top: 8px;
+    margin-bottom: 4px;
+}
+
+/* status */
+QLabel#statusLabel {
+    color: #555555;
+    margin-top: 4px;
+}
+
+/* === BOTÕES GRANDES (CARREGAR, JUNTAR, SEPARAR, CONVERTER) === */
+QPushButton {
+    background-color: #6c757d;   /* cinza padrão */
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 10px 20px;          /* deixa mais alto e encorpado */
+    border: none;
+    font-size: 11pt;             /* fonte maior */
+    font-weight: 600;            /* semi-negrito */
+}
+
+QPushButton:hover {
+    background-color: #5a6268;   /* leve escurecida no hover */
+}
+
+/* botão CARREGAR ARQUIVOS e ações principais */
+QPushButton#primaryButton {
+    background-color: #6c757d;
+    font-weight: 700;            /* um pouco mais forte */
+}
+
+/* botões secundários (JUNTAR/CONVERTER/SEPARAR, etc.) */
+QPushButton#secondaryButton {
+    background-color: #6c757d;
+    font-weight: 700;
+}
+
+/* botão INICIO mais clean (outline) */
+QPushButton#homeButton {
+    background-color: #ffffff;
+    color: #6c757d;
+    border-radius: 6px;
+    border: 1px solid #6c757d;
+    padding: 6px 14px;
+    font-size: 10pt;
+    font-weight: 500;
+}
+
+QPushButton#homeButton:hover {
+    background-color: #f1f3f5;
+}
+
+/* === BOTÕES PEQUENOS NOS CARDS (GIRAR / REMOVER) === */
+QPushButton#rotateButton {
+    background-color: #e9ecef;
+    color: #343a40;
+    border-radius: 11px;
+    padding: 0px;
+    min-width: 22px;
+    max-width: 22px;
+    min-height: 22px;
+    max-height: 22px;
+    font-size: 9pt;
+}
+
+QPushButton#rotateButton:hover {
+    background-color: #ced4da;
+}
+
+QPushButton#removeButton {
+    background-color: #dc3545;
+    color: #ffffff;
+    border-radius: 11px;
+    padding: 0px;
+    min-width: 22px;
+    max-width: 22px;
+    min-height: 22px;
+    max-height: 22px;
+    font-size: 9pt;
+}
+
+QPushButton#removeButton:hover {
+    background-color: #c82333;
+}
+
+/* lista de arquivos / páginas */
+QListWidget {
+    background-color: #f5f7fb;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+/* remove aquele azul forte de seleção */
+QListWidget::item:selected {
+    background: transparent;
+}
+
+/* Scrollbar horizontal e vertical bem discretas */
+QScrollBar:horizontal, QScrollBar:vertical {
+    background: transparent;
+    margin: 0px;
+    height: 6px;
+    width: 6px;
+}
+
+QScrollBar::handle:horizontal, QScrollBar::handle:vertical {
+    background: #b0b0b0;
+    border-radius: 3px;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal,
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    width: 0px;
+    height: 0px;
+    background: transparent;
+}
